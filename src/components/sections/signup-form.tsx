@@ -94,7 +94,7 @@ export function SignupForm() {
                 {plans.find((p) => p.id === confirmedPlanId)?.name}
               </strong>
               . Em breve nosso time entra em contato pra liberar o acesso ao
-              painel do Studio Flow.
+              painel do Studio Schedule.
             </p>
           </div>
         </Container>
@@ -253,7 +253,7 @@ export function SignupForm() {
 
           <p className="text-center text-xs text-muted">
             Ao continuar você concorda com os Termos de Uso e a Política de
-            Privacidade do Studio Flow.
+            Privacidade do Studio Schedule.
           </p>
         </form>
       </Container>

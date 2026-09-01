@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Studio Flow — Agendamento e pagamento com split automático";
+  "Studio Schedule — Agendamento e pagamento com split automático";
 export const size = {
   width: 1200,
   height: 630,
@@ -33,7 +33,7 @@ export default async function Image() {
             letterSpacing: -1,
           }}
         >
-          Studio Flow
+          Studio Schedule
         </div>
         <div
           style={{

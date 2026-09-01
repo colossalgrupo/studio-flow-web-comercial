@@ -1,13 +1,13 @@
-# Studio Flow — Site Comercial
+# Studio Schedule — Site Comercial
 
-Landing page pública (marketing/vendas) do **Studio Flow**, marketplace de
+Landing page pública (marketing/vendas) do **Studio Schedule**, marketplace de
 agendamento com pagamento integrado (Pix e cartão, com split automático)
 para profissionais de beleza e bem-estar — barbearias, estúdios de pilates,
 personal trainers, salões de manicure, podólogas, massoterapistas,
 trancistas e outros autônomos do setor.
 
 Este repositório é a **porta de entrada pública** do produto: onde o
-empreendedor conhece o Studio Flow, compara os planos e cria sua conta. Ele
+empreendedor conhece o Studio Schedule, compara os planos e cria sua conta. Ele
 é diferente dos outros dois repositórios do produto:
 
 - `studio-flow-web` — painel de gestão (uso interno do estabelecimento).
@@ -78,7 +78,7 @@ componentes de UI.
 
 ## Identidade visual
 
-A paleta segue a marca Studio Flow, consistente com os demais produtos,
+A paleta segue a marca Studio Schedule, consistente com os demais produtos,
 com suporte a tema claro e escuro (`prefers-color-scheme`):
 
 | Token | Light | Dark |
@@ -115,5 +115,5 @@ free (Hobby) suficiente para o volume de tráfego deste site público.
 4. Clique em **Deploy**. Cada push na branch `main` gera um novo deploy de
    produção automaticamente; pull requests geram preview deployments.
 5. Domínio próprio (opcional): em **Settings → Domains**, adicione o domínio
-   (ex. `studioflow.com.br`) e aponte o DNS conforme instruído pela Vercel.
+   (ex. `studioschedule.com.br`) e aponte o DNS conforme instruído pela Vercel.
    Isso também está incluído no plano gratuito.
