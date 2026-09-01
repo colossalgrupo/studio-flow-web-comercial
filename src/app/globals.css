@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5f6f3;
+  --surface: #ffffff;
+  --foreground: #12211d;
+  --muted: #5b6b65;
+  --border: #e1e4de;
+
+  --accent: #0f6b5c;
+  --accent-foreground: #ffffff;
+  --gold: #b8863a;
+  --gold-foreground: #2a1c05;
+  --rose: #b15a46;
+  --rose-foreground: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #101513;
+    --surface: #161d1a;
+    --foreground: #eef3f0;
+    --muted: #9fb0a9;
+    --border: #24302b;
+
+    --accent: #48c7a6;
+    --accent-foreground: #08201a;
+    --gold: #d9a857;
+    --gold-foreground: #2a1c05;
+    --rose: #d98a73;
+    --rose-foreground: #2a120a;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-rose: var(--rose);
+  --color-rose-foreground: var(--rose-foreground);
+
+  --font-sans: var(--font-jakarta);
+  --font-display: var(--font-sora);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
