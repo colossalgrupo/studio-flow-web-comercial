@@ -31,6 +31,9 @@ export const metadata: Metadata = {
     "sistema para salão de beleza",
     "Pix para autônomos",
   ],
+  alternates: {
+    canonical: siteUrl,
+  },
   openGraph: {
     title: "Studio Flow — Agendamento e pagamento com split automático",
     description:

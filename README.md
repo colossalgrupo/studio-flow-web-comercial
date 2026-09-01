@@ -96,3 +96,24 @@ com suporte a tema claro e escuro (`prefers-color-scheme`):
 | Standard | R$ 49,90 | 5% | Até 3 |
 | Black | R$ 89,90 | 2,5% | Até 10 |
 | Diamond | R$ 189,90 | 1,5% | Ilimitados |
+
+## Deploy
+
+Este projeto está pronto para deploy gratuito na [Vercel](https://vercel.com)
+— plataforma criada pela mesma equipe do Next.js, com CDN global e um plano
+free (Hobby) suficiente para o volume de tráfego deste site público.
+
+1. Acesse [vercel.com/new](https://vercel.com/new) e importe este
+   repositório (`colossalgrupo/studio-flow-web-comercial`).
+2. A Vercel detecta automaticamente o framework **Next.js** — não é preciso
+   configurar build command, output directory nem install command
+   manualmente.
+3. Configure as variáveis de ambiente listadas em
+   [`.env.local.example`](./.env.local.example) em **Settings → Environment
+   Variables** (hoje nenhuma é obrigatória, pois o formulário de assinatura
+   ainda está mockado; veja [Sobre o formulário de assinatura](#sobre-o-formulário-de-assinatura)).
+4. Clique em **Deploy**. Cada push na branch `main` gera um novo deploy de
+   produção automaticamente; pull requests geram preview deployments.
+5. Domínio próprio (opcional): em **Settings → Domains**, adicione o domínio
+   (ex. `studioflow.com.br`) e aponte o DNS conforme instruído pela Vercel.
+   Isso também está incluído no plano gratuito.
