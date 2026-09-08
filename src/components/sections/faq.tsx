@@ -6,7 +6,7 @@ const faqs = [
   {
     question: "Como funciona o split entre estabelecimento e profissional?",
     answer:
-      "A cada pagamento (Pix ou cartão), o Studio Schedule desconta a taxa da plataforma e divide o restante automaticamente entre o estabelecimento e o profissional que atendeu, de acordo com o percentual de comissão que você configurar para cada um.",
+      "A cada pagamento (Pix ou cartão), o Studio Schedulle desconta a taxa da plataforma e divide o restante automaticamente entre o estabelecimento e o profissional que atendeu, de acordo com o percentual de comissão que você configurar para cada um.",
   },
   {
     question: "Como funciona o repasse: é semanal ou mensal?",
@@ -16,7 +16,7 @@ const faqs = [
   {
     question: "Preciso da conta bancária de cada profissional?",
     answer:
-      "Sim, para o split automático cair certo é preciso que cada profissional cadastre os próprios dados bancários (ou chave Pix) no perfil dele dentro do Studio Schedule. Isso evita que você precise repassar valores manualmente.",
+      "Sim, para o split automático cair certo é preciso que cada profissional cadastre os próprios dados bancários (ou chave Pix) no perfil dele dentro do Studio Schedulle. Isso evita que você precise repassar valores manualmente.",
   },
   {
     question: "Dá pra mudar de plano depois?",
@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "Quais formas de pagamento o cliente final pode usar?",
     answer:
-      "Pix e cartão de crédito ou débito. Todo o processamento acontece dentro do Studio Schedule, então o cliente nunca precisa levar dinheiro nem usar outra maquininha.",
+      "Pix e cartão de crédito ou débito. Todo o processamento acontece dentro do Studio Schedulle, então o cliente nunca precisa levar dinheiro nem usar outra maquininha.",
   },
 ];
 
@@ -42,7 +42,7 @@ export function Faq() {
         <SectionHeading
           eyebrow="Perguntas frequentes"
           title="Ainda com dúvidas?"
-          description="Separamos as perguntas que mais recebemos de quem está avaliando o Studio Schedule."
+          description="Separamos as perguntas que mais recebemos de quem está avaliando o Studio Schedulle."
         />
 
         <div className="mt-12 divide-y divide-border rounded-2xl border border-border bg-surface">

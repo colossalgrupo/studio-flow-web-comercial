@@ -19,7 +19,7 @@ const steps = [
     icon: Wallet,
     title: "Cliente agenda e paga",
     description:
-      "O cliente marca o horário e paga por Pix ou cartão direto pelo Studio Schedule — sem depender de dinheiro na hora.",
+      "O cliente marca o horário e paga por Pix ou cartão direto pelo Studio Schedulle — sem depender de dinheiro na hora.",
   },
   {
     icon: Landmark,

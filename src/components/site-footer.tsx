@@ -10,7 +10,7 @@ export function SiteFooter() {
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent text-accent-foreground">
               <Waves className="h-5 w-5" strokeWidth={2.5} />
             </span>
-            Studio Schedule
+            Studio Schedulle
           </div>
           <p className="mt-4 text-sm text-muted text-pretty">
             Agendamento e pagamento com split automático para profissionais
@@ -66,10 +66,10 @@ export function SiteFooter() {
             <li className="flex items-center gap-2">
               <Mail className="h-4 w-4" />
               <a
-                href="mailto:contato@studioschedule.com.br"
+                href="mailto:contato@studioschedulle.com.br"
                 className="hover:text-foreground"
               >
-                contato@studioschedule.com.br
+                contato@studioschedulle.com.br
               </a>
             </li>
             <li className="flex items-center gap-2">
@@ -78,7 +78,7 @@ export function SiteFooter() {
                 href="https://instagram.com"
                 className="hover:text-foreground"
               >
-                @studioschedule
+                @studioschedulle
               </a>
             </li>
           </ul>
@@ -87,7 +87,7 @@ export function SiteFooter() {
 
       <div className="border-t border-border py-6">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-muted sm:flex-row">
-          <p>© {new Date().getFullYear()} Studio Schedule. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Studio Schedulle. Todos os direitos reservados.</p>
           <p>CNPJ 00.000.000/0001-00</p>
         </Container>
       </div>

@@ -1,13 +1,13 @@
-# Studio Schedule — Site Comercial
+# Studio Schedulle — Site Comercial
 
-Landing page pública (marketing/vendas) do **Studio Schedule**, marketplace de
+Landing page pública (marketing/vendas) do **Studio Schedulle**, marketplace de
 agendamento com pagamento integrado (Pix e cartão, com split automático)
 para profissionais de beleza e bem-estar — barbearias, estúdios de pilates,
 personal trainers, salões de manicure, podólogas, massoterapistas,
 trancistas e outros autônomos do setor.
 
 Este repositório é a **porta de entrada pública** do produto: onde o
-empreendedor conhece o Studio Schedule, compara os planos e cria sua conta. Ele
+empreendedor conhece o Studio Schedulle, compara os planos e cria sua conta. Ele
 é diferente dos outros dois repositórios do produto:
 
 - `studio-flow-web` — painel de gestão (uso interno do estabelecimento).
@@ -78,7 +78,7 @@ componentes de UI.
 
 ## Identidade visual
 
-A paleta segue a marca Studio Schedule, consistente com os demais produtos,
+A paleta segue a marca Studio Schedulle, consistente com os demais produtos,
 com suporte a tema claro e escuro (`prefers-color-scheme`):
 
 | Token | Light | Dark |
@@ -99,21 +99,19 @@ com suporte a tema claro e escuro (`prefers-color-scheme`):
 
 ## Deploy
 
-Este projeto está pronto para deploy gratuito na [Vercel](https://vercel.com)
-— plataforma criada pela mesma equipe do Next.js, com CDN global e um plano
-free (Hobby) suficiente para o volume de tráfego deste site público.
+Este site roda na mesma instância EC2 do `studio-flow-backend` e do
+`studio-flow-web`, como um terceiro processo Next.js standalone atrás do
+Caddy (mesmo padrão dos outros dois — sem custo adicional, sem depender de
+uma conta externa como a Vercel):
 
-1. Acesse [vercel.com/new](https://vercel.com/new) e importe este
-   repositório (`colossalgrupo/studio-flow-web-comercial`).
-2. A Vercel detecta automaticamente o framework **Next.js** — não é preciso
-   configurar build command, output directory nem install command
-   manualmente.
-3. Configure as variáveis de ambiente listadas em
-   [`.env.local.example`](./.env.local.example) em **Settings → Environment
-   Variables** (hoje nenhuma é obrigatória, pois o formulário de assinatura
-   ainda está mockado; veja [Sobre o formulário de assinatura](#sobre-o-formulário-de-assinatura)).
-4. Clique em **Deploy**. Cada push na branch `main` gera um novo deploy de
-   produção automaticamente; pull requests geram preview deployments.
-5. Domínio próprio (opcional): em **Settings → Domains**, adicione o domínio
-   (ex. `studioschedule.com.br`) e aponte o DNS conforme instruído pela Vercel.
-   Isso também está incluído no plano gratuito.
+1. `npm ci && npm run build` (com `output: "standalone"` no
+   `next.config.ts`).
+2. `.next/standalone/server.js` roda via systemd
+   (`studioschedulle-comercial.service`) na porta `3001`, com
+   `HOSTNAME=127.0.0.1`.
+3. O Caddy expõe a porta como `www.studioschedulle.com.br` (com HTTPS
+   automático via Let's Encrypt) e redireciona
+   `studioschedulle.com.br` → `https://www.studioschedulle.com.br`.
+4. Redeploy: `git pull`, `npm ci`, `npm run build`, copiar `.next/static`
+   para dentro de `.next/standalone/.next/static`, `systemctl restart
+   studioschedulle-comercial`.

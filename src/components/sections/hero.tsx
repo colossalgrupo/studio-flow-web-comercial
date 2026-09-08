@@ -47,7 +47,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-lg text-muted text-pretty">
-            O Studio Schedule junta agendamento online e pagamento por Pix ou
+            O Studio Schedulle junta agendamento online e pagamento por Pix ou
             cartão em um só lugar. A cada atendimento, sua parte e a dos seus
             profissionais são divididas automaticamente — sem planilha, sem
             fiado, sem cobrar comissão no fim do mês.
@@ -105,7 +105,7 @@ export function Hero() {
                 <span className="font-semibold">R$ 80,00</span>
               </div>
               <div className="flex items-center justify-between text-sm">
-                <span className="text-muted">Taxa Studio Schedule (2,5%)</span>
+                <span className="text-muted">Taxa Studio Schedulle (2,5%)</span>
                 <span className="font-semibold text-rose">- R$ 2,00</span>
               </div>
               <div className="h-px bg-border" />

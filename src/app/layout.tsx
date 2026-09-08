@@ -12,16 +12,16 @@ const sora = Sora({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://studioschedule.com.br";
+const siteUrl = "https://studioschedulle.com.br";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Studio Schedule — Agendamento e pagamento com split automático",
-    template: "%s | Studio Schedule",
+    default: "Studio Schedulle — Agendamento e pagamento com split automático",
+    template: "%s | Studio Schedulle",
   },
   description:
-    "Studio Schedule é a plataforma de agendamento com pagamento integrado (Pix e cartão) para barbearias, estúdios de pilates, personal trainers, salões de manicure e outros profissionais de beleza e bem-estar. Split automático entre você e seus profissionais.",
+    "Studio Schedulle é a plataforma de agendamento com pagamento integrado (Pix e cartão) para barbearias, estúdios de pilates, personal trainers, salões de manicure e outros profissionais de beleza e bem-estar. Split automático entre você e seus profissionais.",
   keywords: [
     "agendamento online",
     "split de pagamento",
@@ -35,17 +35,17 @@ export const metadata: Metadata = {
     canonical: siteUrl,
   },
   openGraph: {
-    title: "Studio Schedule — Agendamento e pagamento com split automático",
+    title: "Studio Schedulle — Agendamento e pagamento com split automático",
     description:
       "Agenda, Pix e cartão com split automático entre estabelecimento e profissionais. Feito para barbearias, estúdios de pilates, personal trainers e autônomos de beleza e bem-estar.",
     url: siteUrl,
-    siteName: "Studio Schedule",
+    siteName: "Studio Schedulle",
     locale: "pt_BR",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Studio Schedule — Agendamento e pagamento com split automático",
+    title: "Studio Schedulle — Agendamento e pagamento com split automático",
     description:
       "Agenda, Pix e cartão com split automático entre estabelecimento e profissionais.",
   },
