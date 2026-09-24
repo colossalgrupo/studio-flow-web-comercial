@@ -9,23 +9,25 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { categories, plans, type PlanId } from "@/lib/plans";
+import { plans, type PlanId } from "@/lib/plans";
 import { submitSubscription } from "@/services/subscription";
 
 const planIds = plans.map((plan) => plan.id) as [PlanId, ...PlanId[]];
 
-const signupSchema = z.object({
-  name: z.string().trim().min(2, "Informe seu nome completo."),
-  email: z.email("Informe um email válido."),
-  businessName: z
-    .string()
-    .trim()
-    .min(2, "Informe o nome do seu negócio."),
-  category: z.string().min(1, "Selecione uma categoria."),
-  planId: z.enum(planIds, {
-    error: "Selecione um plano.",
-  }),
-});
+const signupSchema = z
+  .object({
+    name: z.string().trim().min(2, "Informe seu nome completo."),
+    email: z.email("Informe um email válido."),
+    password: z.string().min(6, "A senha precisa ter pelo menos 6 caracteres."),
+    confirmPassword: z.string(),
+    planId: z.enum(planIds, {
+      error: "Selecione um plano.",
+    }),
+  })
+  .refine((data) => data.password === data.confirmPassword, {
+    message: "As senhas não conferem.",
+    path: ["confirmPassword"],
+  });
 
 type SignupFormValues = z.infer<typeof signupSchema>;
 
@@ -38,7 +40,7 @@ export function SignupForm() {
     "idle"
   );
   const [errorMessage, setErrorMessage] = useState("");
-  const [confirmedPlanId, setConfirmedPlanId] = useState<PlanId>("black");
+  const [confirmedEmail, setConfirmedEmail] = useState("");
 
   const {
     register,
@@ -50,8 +52,8 @@ export function SignupForm() {
     defaultValues: {
       name: "",
       email: "",
-      businessName: "",
-      category: "",
+      password: "",
+      confirmPassword: "",
       planId: "black",
     },
   });
@@ -71,7 +73,7 @@ export function SignupForm() {
     const result = await submitSubscription(values);
 
     if (result.success) {
-      setConfirmedPlanId(values.planId);
+      setConfirmedEmail(values.email);
       setStatus("success");
     } else {
       setStatus("error");
@@ -86,15 +88,14 @@ export function SignupForm() {
           <div className="flex flex-col items-center rounded-3xl border border-accent/30 bg-accent/5 p-10 text-center">
             <CheckCircle2 className="h-12 w-12 text-accent" />
             <h2 className="font-display mt-4 text-2xl font-bold">
-              Conta criada com sucesso!
+              Falta só um passo!
             </h2>
             <p className="mt-2 text-muted text-pretty">
-              Recebemos seu cadastro no plano{" "}
-              <strong className="text-foreground">
-                {plans.find((p) => p.id === confirmedPlanId)?.name}
-              </strong>
-              . Em breve nosso time entra em contato pra liberar o acesso ao
-              painel do Studio Schedulle.
+              Enviamos um link de confirmação para{" "}
+              <strong className="text-foreground">{confirmedEmail}</strong>.
+              Clique nele (confira o spam também) pra confirmar seu e-mail e
+              finalizar a configuração do seu negócio no painel do Studio
+              Schedulle.
             </p>
           </div>
         </Container>
@@ -156,53 +157,47 @@ export function SignupForm() {
             )}
           </div>
 
-          <div className="flex flex-col gap-1.5">
-            <label htmlFor="businessName" className="text-sm font-semibold">
-              Nome do negócio
-            </label>
-            <input
-              id="businessName"
-              type="text"
-              autoComplete="organization"
-              placeholder="Ex.: Barbearia Alves"
-              className={cn(
-                "h-11 rounded-xl border border-border bg-background px-4 text-sm outline-none transition-colors focus:border-accent",
-                errors.businessName && "border-rose"
+          <div className="grid gap-5 sm:grid-cols-2">
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor="password" className="text-sm font-semibold">
+                Senha
+              </label>
+              <input
+                id="password"
+                type="password"
+                autoComplete="new-password"
+                placeholder="••••••••"
+                className={cn(
+                  "h-11 rounded-xl border border-border bg-background px-4 text-sm outline-none transition-colors focus:border-accent",
+                  errors.password && "border-rose"
+                )}
+                {...register("password")}
+              />
+              {errors.password && (
+                <p className="text-xs text-rose">{errors.password.message}</p>
               )}
-              {...register("businessName")}
-            />
-            {errors.businessName && (
-              <p className="text-xs text-rose">
-                {errors.businessName.message}
-              </p>
-            )}
-          </div>
-
-          <div className="flex flex-col gap-1.5">
-            <label htmlFor="category" className="text-sm font-semibold">
-              Categoria
-            </label>
-            <select
-              id="category"
-              defaultValue=""
-              className={cn(
-                "h-11 rounded-xl border border-border bg-background px-4 text-sm outline-none transition-colors focus:border-accent",
-                errors.category && "border-rose"
+            </div>
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor="confirmPassword" className="text-sm font-semibold">
+                Confirmar senha
+              </label>
+              <input
+                id="confirmPassword"
+                type="password"
+                autoComplete="new-password"
+                placeholder="••••••••"
+                className={cn(
+                  "h-11 rounded-xl border border-border bg-background px-4 text-sm outline-none transition-colors focus:border-accent",
+                  errors.confirmPassword && "border-rose"
+                )}
+                {...register("confirmPassword")}
+              />
+              {errors.confirmPassword && (
+                <p className="text-xs text-rose">
+                  {errors.confirmPassword.message}
+                </p>
               )}
-              {...register("category")}
-            >
-              <option value="" disabled>
-                Selecione uma categoria
-              </option>
-              {categories.map((category) => (
-                <option key={category} value={category}>
-                  {category}
-                </option>
-              ))}
-            </select>
-            {errors.category && (
-              <p className="text-xs text-rose">{errors.category.message}</p>
-            )}
+            </div>
           </div>
 
           <fieldset className="flex flex-col gap-1.5">
@@ -232,6 +227,12 @@ export function SignupForm() {
               <p className="text-xs text-rose">{errors.planId.message}</p>
             )}
           </fieldset>
+
+          <p className="text-xs text-muted">
+            O nome do seu negócio, categoria, endereço e outros dados são
+            preenchidos depois, direto no painel — assim que você confirmar
+            seu e-mail.
+          </p>
 
           {status === "error" && (
             <p className="rounded-xl bg-rose/10 px-4 py-3 text-sm text-rose">
