@@ -75,7 +75,9 @@ export function SiteFooter() {
             <li className="flex items-center gap-2">
               <AtSign className="h-4 w-4" />
               <a
-                href="https://instagram.com"
+                href="https://instagram.com/studioschedulle"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="hover:text-foreground"
               >
                 @studioschedulle
