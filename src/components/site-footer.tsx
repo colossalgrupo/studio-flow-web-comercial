@@ -1,4 +1,5 @@
-import { Waves, Mail, AtSign } from "lucide-react";
+import Image from "next/image";
+import { Mail, AtSign } from "lucide-react";
 import { Container } from "@/components/ui/container";
 
 export function SiteFooter() {
@@ -7,9 +8,7 @@ export function SiteFooter() {
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <div className="flex items-center gap-2 font-display text-lg font-bold">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent text-accent-foreground">
-              <Waves className="h-5 w-5" strokeWidth={2.5} />
-            </span>
+            <Image src="/brand/mark.svg" alt="" width={43} height={36} />
             Studio Schedulle
           </div>
           <p className="mt-4 text-sm text-muted text-pretty">

@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Waves } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { buttonVariants } from "@/components/ui/button";
 
@@ -14,9 +14,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur-md">
       <Container className="flex h-16 items-center justify-between sm:h-20">
         <Link href="#top" className="flex items-center gap-2 font-display text-lg font-bold">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent text-accent-foreground">
-            <Waves className="h-5 w-5" strokeWidth={2.5} />
-          </span>
+          <Image src="/brand/mark.svg" alt="" width={43} height={36} />
           Studio Schedulle
         </Link>
 
