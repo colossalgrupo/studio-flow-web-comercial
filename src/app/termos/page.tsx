@@ -45,7 +45,8 @@ export default function TermsPage() {
         ))}
       </ul>
       <p>
-        O novo cadastro tem 7 dias de uso grátis. No 5º dia, enviamos um e-mail avisando que o período
+        Cada negócio tem 7 dias de uso grátis, contados do cadastro do estabelecimento no painel. O
+        período grátis é concedido uma única vez: quem cancela e volta não ganha outro. No 5º dia, enviamos um e-mail avisando que o período
         grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia.
       </p>
       <ul>
@@ -59,6 +60,7 @@ export default function TermsPage() {
           grátis, o acesso é pausado e nada é debitado.
         </li>
       </ul>
+      <p>Se uma cobrança no cartão for recusada, o acesso é pausado até a regularização.</p>
       <p>
         Cancelando dentro do período grátis, nada é cobrado. Depois da cobrança, a mensalidade do
         período já iniciado não é reembolsada, salvo nos casos em que a lei garantir o reembolso.
@@ -72,10 +74,18 @@ export default function TermsPage() {
 
       <h2>4. Pausa e cancelamento do plano</h2>
       <p>
-        Você pode pausar ou cancelar o plano a qualquer momento, pelo e-mail{" "}
-        <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. A pausa dura até 3 meses; sem
-        reativação nesse prazo, o plano é cancelado. Com o cancelamento, os dados do plano são
-        apagados, exceto os que a lei exigir guardar. Exporte ou anote antes o que precisar.
+        Você pode pausar ou cancelar o plano a qualquer momento no próprio painel, ou pedir pelo
+        e-mail <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+      </p>
+      <p>
+        A pausa dura até 3 meses. Avisamos por e-mail 7 dias antes do fim desse prazo e, sem
+        reativação, o plano é cancelado.
+      </p>
+      <p>
+        Cancelando durante o período grátis, os dados do negócio são apagados imediatamente.
+        Cancelando depois de pagar, o acesso e os dados ficam disponíveis até o fim do mês pago e
+        então são apagados. A sua conta de login, os registros de pagamento e o que a lei exigir
+        guardar são mantidos. Exporte ou anote antes o que precisar.
       </p>
 
       <h2>5. Pagamentos dos clientes e repasses</h2>
