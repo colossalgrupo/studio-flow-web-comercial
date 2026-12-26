@@ -46,9 +46,19 @@ export default function TermsPage() {
       </ul>
       <p>
         O novo cadastro tem 7 dias de uso grátis. No 5º dia, enviamos um e-mail avisando que o período
-        grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia. No 7º dia, se você não
-        tiver cancelado, é cobrada a primeira mensalidade do plano escolhido.
+        grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia.
       </p>
+      <ul>
+        <li>
+          <strong>Cartão de crédito:</strong> você cadastra o cartão no início e, se não tiver
+          cancelado, a primeira mensalidade é cobrada automaticamente no 7º dia.
+        </li>
+        <li>
+          <strong>Pix:</strong> os e-mails do 5º e do 6º dia trazem o QR Code para pagamento. Ao
+          pagar, você autoriza também as mensalidades seguintes. Sem o pagamento até o fim do período
+          grátis, o acesso é pausado e nada é debitado.
+        </li>
+      </ul>
       <p>
         Cancelando dentro do período grátis, nada é cobrado. Depois da cobrança, a mensalidade do
         período já iniciado não é reembolsada, salvo nos casos em que a lei garantir o reembolso.
