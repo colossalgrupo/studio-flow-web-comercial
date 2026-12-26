@@ -3,7 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Bundle mínimo e autocontido — a mesma t3.micro roda também o backend
   // Java e o painel de gestão.
-  output: "standalone",
+  // Na Vercel o standalone quebra o build (next-server.js.nft.json ausente).
+  output: process.env.VERCEL ? undefined : "standalone",
 };
 
 export default nextConfig;

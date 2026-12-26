@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 export const alt =
@@ -9,6 +11,8 @@ export const size = {
 export const contentType = "image/png";
 
 export default async function Image() {
+  const mark = await readFile(join(process.cwd(), "public/brand/mark.svg"), "base64");
+
   return new ImageResponse(
     (
       <div
@@ -19,17 +23,24 @@ export default async function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "linear-gradient(135deg, #101513 0%, #0f6b5c 100%)",
+          background: "linear-gradient(135deg, #101513 0%, #0a4a20 100%)",
           color: "#eef3f0",
           fontFamily: "sans-serif",
         }}
       >
+        <img
+          src={`data:image/svg+xml;base64,${mark}`}
+          alt=""
+          width={120}
+          height={100}
+          style={{ marginBottom: 24 }}
+        />
         <div
           style={{
             display: "flex",
             fontSize: 40,
             fontWeight: 700,
-            color: "#48c7a6",
+            color: "#3dd66f",
             letterSpacing: -1,
           }}
         >
