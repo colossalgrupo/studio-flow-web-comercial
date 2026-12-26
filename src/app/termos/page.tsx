@@ -14,7 +14,7 @@ export default function TermsPage() {
     <LegalPage title="Termos de Uso" updatedAt="26 de dezembro de 2026">
       <p>
         Estes termos regem o uso do site, do painel de gestão, do aplicativo e do atendimento do
-        Studio Schedulle. Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
+        Studio Schedulle (CNPJ 61.617.284/0001-54). Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
         <Link href="/privacidade">Política de Privacidade</Link>.
       </p>
 
@@ -44,6 +44,15 @@ export default function TermsPage() {
           </li>
         ))}
       </ul>
+      <p>
+        O novo cadastro tem 7 dias de uso grátis. No 5º dia, enviamos um e-mail avisando que o período
+        grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia. No 7º dia, se você não
+        tiver cancelado, é cobrada a primeira mensalidade do plano escolhido.
+      </p>
+      <p>
+        Cancelando dentro do período grátis, nada é cobrado. Depois da cobrança, a mensalidade do
+        período já iniciado não é reembolsada, salvo nos casos em que a lei garantir o reembolso.
+      </p>
       <p>
         A mensalidade é renovada a cada mês e a taxa por transação é descontada de cada pagamento
         recebido pela plataforma. Não há taxa de adesão, fidelidade nem multa de cancelamento.

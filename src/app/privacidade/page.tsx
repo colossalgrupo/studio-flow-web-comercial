@@ -20,7 +20,8 @@ export default function PrivacyPage() {
 
       <h2>1. Quem é o responsável</h2>
       <p>
-        O Studio Schedulle é o controlador dos dados das contas na plataforma. O canal para qualquer
+        O Studio Schedulle, CNPJ 61.617.284/0001-54, é o controlador dos dados das contas na
+        plataforma. O canal para qualquer
         assunto sobre privacidade é <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
       </p>
       <p>
@@ -84,7 +85,8 @@ export default function PrivacyPage() {
         <li>Quando pedirmos o seu consentimento, você pode retirá-lo a qualquer momento.</li>
       </ul>
       <p>
-        Enviamos e-mails de confirmação de cadastro, código de acesso e redefinição de senha. Não
+        Enviamos e-mails de confirmação de cadastro, código de acesso, redefinição de senha e avisos
+        sobre o fim do período grátis e a cobrança. Não
         vendemos dados pessoais nem os usamos para publicidade de terceiros.
       </p>
 
