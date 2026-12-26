@@ -14,7 +14,7 @@ export default function TermsPage() {
     <LegalPage title="Termos de Uso" updatedAt="26 de dezembro de 2026">
       <p>
         Estes termos regem o uso do site, do painel de gestão, do aplicativo e do atendimento do
-        Studio Schedulle (CNPJ 61.617.284/0001-54). Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
+        Studio Schedulle, serviço da Studio Schedulle Serviços (CNPJ 61.617.284/0001-54). Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
         <Link href="/privacidade">Política de Privacidade</Link>.
       </p>
 

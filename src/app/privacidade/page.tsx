@@ -20,7 +20,7 @@ export default function PrivacyPage() {
 
       <h2>1. Quem é o responsável</h2>
       <p>
-        O Studio Schedulle, CNPJ 61.617.284/0001-54, é o controlador dos dados das contas na
+        A Studio Schedulle Serviços (Studio Schedulle), CNPJ 61.617.284/0001-54, é a controladora dos dados das contas na
         plataforma. O canal para qualquer
         assunto sobre privacidade é <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
       </p>

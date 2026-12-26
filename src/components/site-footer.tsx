@@ -90,7 +90,7 @@ export function SiteFooter() {
       <div className="border-t border-border py-6">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-muted sm:flex-row">
           <p>© {new Date().getFullYear()} Studio Schedulle. Todos os direitos reservados.</p>
-          <p>CNPJ 61.617.284/0001-54</p>
+          <p>Studio Schedulle Serviços · CNPJ 61.617.284/0001-54</p>
         </Container>
       </div>
     </footer>
