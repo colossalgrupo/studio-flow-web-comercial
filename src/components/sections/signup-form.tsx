@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -253,8 +254,15 @@ export function SignupForm() {
           </Button>
 
           <p className="text-center text-xs text-muted">
-            Ao continuar você concorda com os Termos de Uso e a Política de
-            Privacidade do Studio Schedulle.
+            Ao continuar você concorda com os{" "}
+            <Link href="/termos" target="_blank" className="underline">
+              Termos de Uso
+            </Link>{" "}
+            e a{" "}
+            <Link href="/privacidade" target="_blank" className="underline">
+              Política de Privacidade
+            </Link>{" "}
+            do Studio Schedulle.
           </p>
         </form>
       </Container>
