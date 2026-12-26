@@ -110,7 +110,7 @@ export function SignupForm() {
         <SectionHeading
           eyebrow="Cadastro"
           title="Crie sua conta e comece a agendar"
-          description="Preencha seus dados, escolha um plano e a gente cuida do resto."
+          description="São 7 dias grátis. Preencha seus dados, escolha um plano e a gente cuida do resto."
         />
 
         <form
@@ -232,7 +232,9 @@ export function SignupForm() {
           <p className="text-xs text-muted">
             O nome do seu negócio, categoria, endereço e outros dados são
             preenchidos depois, direto no painel — assim que você confirmar
-            seu e-mail.
+            seu e-mail. Lá você também escolhe como pagar depois dos 7 dias
+            grátis: cartão, cobrado no 7º dia, ou Pix. Cancelando antes, nada é
+            cobrado.
           </p>
 
           {status === "error" && (

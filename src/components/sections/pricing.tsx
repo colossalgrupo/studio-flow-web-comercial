@@ -12,7 +12,7 @@ export function Pricing() {
         <SectionHeading
           eyebrow="Planos e preços"
           title="Um plano pra cada tamanho de negócio"
-          description="Taxa por transação cai conforme o plano — você paga menos quanto mais vende. Sem taxa de adesão, sem fidelidade."
+          description="Taxa por transação cai conforme o plano — você paga menos quanto mais vende. 7 dias grátis, sem taxa de adesão e sem fidelidade."
         />
 
         <div className="mt-16 grid gap-6 lg:grid-cols-3 lg:items-start">
