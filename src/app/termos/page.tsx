@@ -14,7 +14,7 @@ export default function TermsPage() {
     <LegalPage title="Termos de Uso" updatedAt="26 de dezembro de 2026">
       <p>
         Estes termos regem o uso do site, do painel de gestão, do aplicativo e do atendimento do
-        Studio Schedulle. Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
+        Studio Schedulle, serviço da Studio Schedulle Serviços (CNPJ 61.617.284/0001-54). Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
         <Link href="/privacidade">Política de Privacidade</Link>.
       </p>
 
@@ -45,6 +45,27 @@ export default function TermsPage() {
         ))}
       </ul>
       <p>
+        Cada negócio tem 7 dias de uso grátis, contados do cadastro do estabelecimento no painel. O
+        período grátis é concedido uma única vez: quem cancela e volta não ganha outro. No 5º dia, enviamos um e-mail avisando que o período
+        grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia.
+      </p>
+      <ul>
+        <li>
+          <strong>Cartão de crédito:</strong> você cadastra o cartão no início e, se não tiver
+          cancelado, a primeira mensalidade é cobrada automaticamente no 7º dia.
+        </li>
+        <li>
+          <strong>Pix:</strong> os e-mails do 5º e do 6º dia trazem o QR Code para pagamento. Ao
+          pagar, você autoriza também as mensalidades seguintes. Sem o pagamento até o fim do período
+          grátis, o acesso é pausado e nada é debitado.
+        </li>
+      </ul>
+      <p>Se uma cobrança no cartão for recusada, o acesso é pausado até a regularização.</p>
+      <p>
+        Cancelando dentro do período grátis, nada é cobrado. Depois da cobrança, a mensalidade do
+        período já iniciado não é reembolsada, salvo nos casos em que a lei garantir o reembolso.
+      </p>
+      <p>
         A mensalidade é renovada a cada mês e a taxa por transação é descontada de cada pagamento
         recebido pela plataforma. Não há taxa de adesão, fidelidade nem multa de cancelamento.
         Mudanças de plano valem a partir do ciclo seguinte. Alterações de preço serão avisadas com
@@ -53,10 +74,18 @@ export default function TermsPage() {
 
       <h2>4. Pausa e cancelamento do plano</h2>
       <p>
-        Você pode pausar ou cancelar o plano a qualquer momento, pelo e-mail{" "}
-        <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. A pausa dura até 3 meses; sem
-        reativação nesse prazo, o plano é cancelado. Com o cancelamento, os dados do plano são
-        apagados, exceto os que a lei exigir guardar. Exporte ou anote antes o que precisar.
+        Você pode pausar ou cancelar o plano a qualquer momento no próprio painel, ou pedir pelo
+        e-mail <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+      </p>
+      <p>
+        A pausa dura até 3 meses. Avisamos por e-mail 7 dias antes do fim desse prazo e, sem
+        reativação, o plano é cancelado.
+      </p>
+      <p>
+        Cancelando durante o período grátis, os dados do negócio são apagados imediatamente.
+        Cancelando depois de pagar, o acesso e os dados ficam disponíveis até o fim do mês pago e
+        então são apagados. A sua conta de login, os registros de pagamento e o que a lei exigir
+        guardar são mantidos. Exporte ou anote antes o que precisar.
       </p>
 
       <h2>5. Pagamentos dos clientes e repasses</h2>
