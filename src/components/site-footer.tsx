@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Mail, AtSign } from "lucide-react";
 import { Container } from "@/components/ui/container";
 
@@ -21,24 +22,24 @@ export function SiteFooter() {
           <h3 className="text-sm font-semibold">Produto</h3>
           <ul className="mt-4 flex flex-col gap-3 text-sm text-muted">
             <li>
-              <a href="#como-funciona" className="hover:text-foreground">
+              <Link href="/#como-funciona" className="hover:text-foreground">
                 Como funciona
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#planos" className="hover:text-foreground">
+              <Link href="/#planos" className="hover:text-foreground">
                 Planos e preços
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#faq" className="hover:text-foreground">
+              <Link href="/#faq" className="hover:text-foreground">
                 Perguntas frequentes
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#assinar" className="hover:text-foreground">
+              <Link href="/#assinar" className="hover:text-foreground">
                 Criar conta
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -47,14 +48,14 @@ export function SiteFooter() {
           <h3 className="text-sm font-semibold">Institucional</h3>
           <ul className="mt-4 flex flex-col gap-3 text-sm text-muted">
             <li>
-              <a href="#" className="hover:text-foreground">
+              <Link href="/termos" className="hover:text-foreground">
                 Termos de uso
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" className="hover:text-foreground">
+              <Link href="/privacidade" className="hover:text-foreground">
                 Política de privacidade
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -89,7 +90,6 @@ export function SiteFooter() {
       <div className="border-t border-border py-6">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-muted sm:flex-row">
           <p>© {new Date().getFullYear()} Studio Schedulle. Todos os direitos reservados.</p>
-          <p>CNPJ 00.000.000/0001-00</p>
         </Container>
       </div>
     </footer>
