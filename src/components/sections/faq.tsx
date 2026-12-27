@@ -24,6 +24,11 @@ const faqs = [
       "Sim. Você pode fazer upgrade ou downgrade quando quiser direto no painel — a mudança de taxa e limite de profissionais vale a partir do próximo ciclo de cobrança.",
   },
   {
+    question: "Como funcionam os 7 dias grátis?",
+    answer:
+      "O período começa quando você cadastra seu negócio. No 5º e no 6º dia mandamos um e-mail avisando que está acabando. Com cartão cadastrado, a primeira mensalidade é cobrada no 7º dia se você não cancelar. Com Pix, você paga pelo QR Code enviado por e-mail e autoriza os meses seguintes; sem o pagamento, o acesso é pausado e nada é debitado.",
+  },
+  {
     question: "Tem taxa de adesão ou fidelidade?",
     answer:
       "Não. Você paga só a mensalidade do plano escolhido mais a taxa por transação. Pode cancelar quando quiser, sem multa.",
