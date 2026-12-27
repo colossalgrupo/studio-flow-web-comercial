@@ -45,8 +45,8 @@ export default function TermsPage() {
         ))}
       </ul>
       <p>
-        Cada negócio tem 7 dias de uso grátis, contados do cadastro do estabelecimento no painel. O
-        período grátis é concedido uma única vez: quem cancela e volta não ganha outro. No 5º dia, enviamos um e-mail avisando que o período
+        O plano e a assinatura são da conta. Cada conta tem 7 dias de uso grátis, contados da
+        ativação, quando o e-mail é confirmado. O período grátis é concedido uma única vez: quem cancela e volta não ganha outro. No 5º dia, enviamos um e-mail avisando que o período
         grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia.
       </p>
       <ul>
