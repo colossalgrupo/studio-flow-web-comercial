@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Política de Privacidade" updatedAt="26 de dezembro de 2026">
+    <LegalPage title="Política de Privacidade" updatedAt="28 de dezembro de 2026">
       <p>
         Esta política explica quais dados pessoais o Studio Schedulle coleta, para que usa, com quem
         compartilha e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (Lei nº
@@ -165,7 +165,9 @@ export default function PrivacyPage() {
         automatizadas, além de revogar o consentimento e se opor a um tratamento. Para isso, ou para
         excluir a sua conta, escreva para{" "}
         <a href={`mailto:${contactEmail}`}>{contactEmail}</a> a partir do e-mail cadastrado.
-        Respondemos nos prazos da LGPD. Você também pode reclamar à ANPD.
+        Respondemos nos prazos da LGPD. Você também pode reclamar à ANPD. No aplicativo, a
+        exclusão também pode ser feita no Perfil; veja <Link href="/excluir-conta">como excluir a
+        conta</Link>.
       </p>
 
       <h2>10. Crianças e adolescentes</h2>
