@@ -64,8 +64,11 @@ export default function PrivacyPage() {
         </li>
       </ul>
       <p>
-        O aplicativo não coleta a sua localização, contatos, fotos ou arquivos. Se uma função futura
-        precisar da localização, pediremos a sua permissão antes e atualizaremos esta política.
+        O aplicativo pede a sua localização aproximada, se você permitir, para mostrar os
+        estabelecimentos perto de você. A distância é calculada no próprio aparelho, que pode
+        consultar o serviço de endereços do Google, e a sua posição não é enviada aos nossos
+        servidores. Você pode recusar e digitar um bairro ou CEP. O aplicativo não coleta
+        contatos, fotos ou arquivos.
       </p>
 
       <h2>3. Para que usamos e com qual base legal</h2>
