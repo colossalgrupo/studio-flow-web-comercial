@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Termos de Uso" updatedAt="26 de dezembro de 2026">
+    <LegalPage title="Termos de Uso" updatedAt="30 de dezembro de 2026">
       <p>
         Estes termos regem o uso do site, do painel de gestão, do aplicativo e do atendimento do
         Studio Schedulle, serviço da Studio Schedulle Serviços (CNPJ 61.617.284/0001-54). Ao criar uma conta ou usar o serviço, você concorda com eles e com a{" "}
@@ -45,25 +45,28 @@ export default function TermsPage() {
         ))}
       </ul>
       <p>
-        O plano e a assinatura são da conta. Cada conta tem 7 dias de uso grátis, contados da
-        ativação, quando o e-mail é confirmado. O período grátis é concedido uma única vez: quem cancela e volta não ganha outro. No 5º dia, enviamos um e-mail avisando que o período
-        grátis termina em 2 dias; no 6º dia, outro avisando que falta 1 dia.
+        O plano e a assinatura são da conta. Depois de confirmar o e-mail com o código de 6 dígitos,
+        o primeiro mês é pago antes do cadastro do estabelecimento. Não há período grátis.
       </p>
       <ul>
         <li>
-          <strong>Cartão de crédito:</strong> você cadastra o cartão no início e, se não tiver
-          cancelado, a primeira mensalidade é cobrada automaticamente no 7º dia.
+          <strong>Cartão de crédito:</strong> a primeira mensalidade é cobrada na hora e as seguintes,
+          automaticamente, a cada mês. O número do cartão é cifrado antes do envio à empresa de
+          pagamentos e não fica guardado.
         </li>
         <li>
-          <strong>Pix:</strong> os e-mails do 5º e do 6º dia trazem o QR Code para pagamento. Ao
-          pagar, você autoriza também as mensalidades seguintes. Sem o pagamento até o fim do período
-          grátis, o acesso é pausado e nada é debitado.
+          <strong>Pix:</strong> ao pagar o primeiro QR Code pelo Pix Automático, você autoriza o
+          débito das mensalidades seguintes. Se o Pix Automático não estiver disponível, cada mês é
+          pago por um QR Code enviado por e-mail antes do vencimento.
         </li>
       </ul>
-      <p>Se uma cobrança no cartão for recusada, o acesso é pausado até a regularização.</p>
+      <p>Se uma cobrança for recusada ou não for paga, o acesso é pausado até a regularização.</p>
       <p>
-        Cancelando dentro do período grátis, nada é cobrado. Depois da cobrança, a mensalidade do
-        período já iniciado não é reembolsada, salvo nos casos em que a lei garantir o reembolso.
+        <strong>Arrependimento em 7 dias:</strong> cancelando em até 7 dias do primeiro pagamento
+        (art. 49 do Código de Defesa do Consumidor), devolvemos o valor pago inteiro, pelo mesmo meio
+        de pagamento. No cartão, o prazo para o estorno aparecer na fatura depende do banco. Depois
+        desses 7 dias, a mensalidade do período já iniciado não é reembolsada, salvo nos casos em que
+        a lei garantir o reembolso.
       </p>
       <p>
         A mensalidade é renovada a cada mês e a taxa por transação é descontada de cada pagamento
@@ -82,8 +85,8 @@ export default function TermsPage() {
         reativação, o plano é cancelado.
       </p>
       <p>
-        Cancelando durante o período grátis, os dados do negócio são apagados imediatamente.
-        Cancelando depois de pagar, o acesso e os dados ficam disponíveis até o fim do mês pago e
+        Cancelando dentro dos 7 dias, o acesso termina na hora e os dados do negócio são apagados.
+        Cancelando depois, o acesso e os dados ficam disponíveis até o fim do mês pago e
         então são apagados. A sua conta de login, os registros de pagamento e o que a lei exigir
         guardar são mantidos. Exporte ou anote antes o que precisar.
       </p>
