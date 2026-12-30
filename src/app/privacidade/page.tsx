@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Política de Privacidade" updatedAt="28 de dezembro de 2026">
+    <LegalPage title="Política de Privacidade" updatedAt="30 de dezembro de 2026">
       <p>
         Esta política explica quais dados pessoais o Studio Schedulle coleta, para que usa, com quem
         compartilha e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (Lei nº
@@ -63,6 +63,11 @@ export default function PrivacyPage() {
           remover o cartão ou excluir a conta.
         </li>
         <li>
+          <strong>Mensalidade do plano:</strong> CPF ou CNPJ, celular e endereço de cobrança. O
+          cartão digitado no painel sai do navegador cifrado, passa pelo nosso servidor e é enviado à
+          empresa que processa o pagamento. Guardamos só a bandeira e os quatro últimos dígitos.
+        </li>
+        <li>
           <strong>WhatsApp:</strong> número, nome do perfil e mensagens trocadas com o nosso
           atendimento.
         </li>
@@ -97,7 +102,7 @@ export default function PrivacyPage() {
       </ul>
       <p>
         Enviamos e-mails de confirmação de cadastro, código de acesso, redefinição de senha e avisos
-        sobre o fim do período grátis e a cobrança. Não
+        sobre a cobrança e o cancelamento. Não
         vendemos dados pessoais nem os usamos para publicidade de terceiros.
       </p>
 
@@ -158,7 +163,7 @@ export default function PrivacyPage() {
         exclusão, apagamos ou anonimizamos o que não precisar ser mantido por lei, para defesa em
         processos ou para prevenir fraudes. Ao cancelar o plano, os dados do negócio são apagados nos
         prazos descritos nos Termos de Uso; mantemos a conta de login, os registros de pagamento e um
-        código derivado do CPF ou CNPJ, usado para não conceder o período grátis duas vezes. Códigos de verificação valem por 15 minutos.
+        código derivado do CPF ou CNPJ, usado para não repetir ofertas. Códigos de verificação valem por 15 minutos.
       </p>
 
       <h2>8. Segurança</h2>

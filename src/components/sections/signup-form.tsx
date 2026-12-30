@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 import { PasswordInput } from "@/components/ui/password-input";
 import { cn } from "@/lib/utils";
 import { plans, type PlanId } from "@/lib/plans";
-import { submitSubscription } from "@/services/subscription";
+import { submitSubscription, urlDeConfirmacao } from "@/services/subscription";
 
 const planIds = plans.map((plan) => plan.id) as [PlanId, ...PlanId[]];
 
@@ -77,6 +77,8 @@ export function SignupForm() {
     if (result.success) {
       setConfirmedEmail(values.email);
       setStatus("success");
+      // O código é digitado no painel, onde seguem o pagamento e o cadastro do negócio.
+      window.location.assign(urlDeConfirmacao(values.email));
     } else {
       setStatus("error");
       setErrorMessage(result.message);
@@ -90,15 +92,16 @@ export function SignupForm() {
           <div className="flex flex-col items-center rounded-3xl border border-accent/30 bg-accent/5 p-10 text-center">
             <CheckCircle2 className="h-12 w-12 text-accent" />
             <h2 className="font-display mt-4 text-2xl font-bold">
-              Falta só um passo!
+              Confira seu e-mail
             </h2>
             <p className="mt-2 text-muted text-pretty">
-              Enviamos um link de confirmação para{" "}
-              <strong className="text-foreground">{confirmedEmail}</strong>.
-              Clique nele (confira o spam também) pra confirmar seu e-mail e
-              finalizar a configuração do seu negócio no painel do Studio
-              Schedulle.
+              Enviamos um código de 6 dígitos para{" "}
+              <strong className="text-foreground">{confirmedEmail}</strong>{" "}
+              (olhe o spam também).
             </p>
+            <a href={urlDeConfirmacao(confirmedEmail)} className="mt-4 font-semibold text-accent underline">
+              Digitar o código
+            </a>
           </div>
         </Container>
       </section>
@@ -111,7 +114,7 @@ export function SignupForm() {
         <SectionHeading
           eyebrow="Cadastro"
           title="Crie sua conta e comece a agendar"
-          description="São 7 dias grátis. Preencha seus dados, escolha um plano e a gente cuida do resto."
+          description="Preencha seus dados e escolha um plano. Você tem 7 dias para cancelar com o dinheiro de volta."
         />
 
         <form
@@ -229,11 +232,9 @@ export function SignupForm() {
           </fieldset>
 
           <p className="text-xs text-muted">
-            O nome do seu negócio, categoria, endereço e outros dados são
-            preenchidos depois, direto no painel — assim que você confirmar
-            seu e-mail. Lá você também escolhe como pagar depois dos 7 dias
-            grátis: cartão, cobrado no 7º dia, ou Pix. Cancelando antes, nada é
-            cobrado.
+            Depois deste passo você digita o código que enviamos por e-mail,
+            paga o primeiro mês por cartão ou Pix e cadastra o seu negócio.
+            Cancelando em até 7 dias, devolvemos o valor inteiro.
           </p>
 
           {status === "error" && (

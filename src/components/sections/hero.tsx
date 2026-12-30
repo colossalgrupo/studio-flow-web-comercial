@@ -58,7 +58,7 @@ export function Hero() {
               href="#assinar"
               className={buttonVariants({ variant: "primary", size: "lg" })}
             >
-              Criar minha conta grátis
+              Criar minha conta
               <ArrowRight className="h-4 w-4" />
             </a>
             <a

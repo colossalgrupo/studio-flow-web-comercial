@@ -22,12 +22,15 @@ function apiUrl(): string {
   return url.replace(/\/$/, "");
 }
 
+/** Página do painel onde se digita o código recebido por e-mail. */
+export function urlDeConfirmacao(email: string): string {
+  const painel = process.env.NEXT_PUBLIC_PAINEL_URL || "https://app.studioschedulle.com.br";
+  return `${painel.replace(/\/$/, "")}/confirmar-email?email=${encodeURIComponent(email)}`;
+}
+
 /**
- * Cria a conta (POST /auth/registrar) no backend real. Isso só cria o usuário e dispara
- * o e-mail de verificação — o cadastro do estabelecimento (endereço, CPF/CNPJ, plano
- * aplicado de fato) acontece depois, no painel (app.studioschedulle.com.br/onboarding),
- * assim que a pessoa confirma o e-mail. Não dá pra pular a verificação de e-mail nem
- * pra criar o estabelecimento aqui, porque login só é liberado após confirmar o e-mail.
+ * Cria a conta (POST /auth/registrar), que dispara o código por e-mail. A confirmação, o
+ * primeiro pagamento e o cadastro do estabelecimento acontecem depois, no painel.
  */
 export async function submitSubscription(
   data: SubscriptionRequest
