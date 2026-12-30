@@ -114,6 +114,11 @@ export default function PrivacyPage() {
           especialidades dos profissionais podem ser exibidos a quem procura um horário.
         </li>
         <li>
+          <strong>ViaCEP:</strong> ao digitar um CEP no painel ou no aplicativo, só o número do CEP
+          é enviado a esse serviço para preencher ou mostrar o endereço. Como em qualquer consulta
+          pela internet, ele recebe também o endereço IP do aparelho.
+        </li>
+        <li>
           <strong>Asaas:</strong> processamento de pagamentos, cobranças e repasses, incluindo a
           abertura das contas que recebem a divisão dos valores.
         </li>
