@@ -52,7 +52,15 @@ export default function PrivacyPage() {
         <li>
           <strong>Agendamentos e pagamentos:</strong> serviço, profissional, data e horário, valor,
           forma e situação do pagamento e a divisão dos valores. O CPF informado para pagar é enviado
-          à empresa que processa o pagamento. Não guardamos número de cartão.
+          à empresa que processa o pagamento.
+        </li>
+        <li>
+          <strong>Cartão de crédito no aplicativo:</strong> número, nome, validade, código de
+          segurança, CEP, número do endereço e celular do titular saem do aparelho cifrados, passam
+          pelo nosso servidor e são enviados à empresa que processa o pagamento. Não guardamos o
+          número nem o código de segurança. Se você pedir para salvar o cartão, guardamos um código
+          cifrado fornecido por essa empresa, os quatro últimos dígitos e a bandeira, até você
+          remover o cartão ou excluir a conta.
         </li>
         <li>
           <strong>WhatsApp:</strong> número, nome do perfil e mensagens trocadas com o nosso
