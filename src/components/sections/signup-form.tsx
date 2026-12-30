@@ -9,6 +9,7 @@ import { CheckCircle2, Loader2 } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
+import { PasswordInput } from "@/components/ui/password-input";
 import { cn } from "@/lib/utils";
 import { plans, type PlanId } from "@/lib/plans";
 import { submitSubscription } from "@/services/subscription";
@@ -163,9 +164,8 @@ export function SignupForm() {
               <label htmlFor="password" className="text-sm font-semibold">
                 Senha
               </label>
-              <input
+              <PasswordInput
                 id="password"
-                type="password"
                 autoComplete="new-password"
                 placeholder="••••••••"
                 className={cn(
@@ -182,9 +182,8 @@ export function SignupForm() {
               <label htmlFor="confirmPassword" className="text-sm font-semibold">
                 Confirmar senha
               </label>
-              <input
+              <PasswordInput
                 id="confirmPassword"
-                type="password"
                 autoComplete="new-password"
                 placeholder="••••••••"
                 className={cn(
