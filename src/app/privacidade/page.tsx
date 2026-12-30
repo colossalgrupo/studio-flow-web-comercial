@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Política de Privacidade" updatedAt="28 de dezembro de 2026">
+    <LegalPage title="Política de Privacidade" updatedAt="30 de dezembro de 2026">
       <p>
         Esta política explica quais dados pessoais o Studio Schedulle coleta, para que usa, com quem
         compartilha e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (Lei nº
