@@ -1,5 +1,6 @@
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { Pricing } from "@/components/sections/pricing";
@@ -18,6 +19,7 @@ export default function Home() {
         <SignupForm />
       </main>
       <SiteFooter />
+      <WhatsAppButton />
     </>
   );
 }

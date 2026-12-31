@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, AtSign } from "lucide-react";
+import { Mail, AtSign, MessageCircle } from "lucide-react";
 import { Container } from "@/components/ui/container";
+import { WHATSAPP_URL } from "@/lib/whatsapp";
 
 export function SiteFooter() {
   return (
@@ -64,6 +65,17 @@ export function SiteFooter() {
           <h3 className="text-sm font-semibold">Contato</h3>
           <ul className="mt-4 flex flex-col gap-3 text-sm text-muted">
             <li className="flex items-center gap-2">
+              <MessageCircle className="h-4 w-4" />
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-foreground"
+              >
+                WhatsApp +55 71 9947-8772
+              </a>
+            </li>
+            <li className="flex items-center gap-2">
               <Mail className="h-4 w-4" />
               <a
                 href="mailto:contato@studioschedulle.com.br"
@@ -87,7 +99,7 @@ export function SiteFooter() {
         </div>
       </Container>
 
-      <div className="border-t border-border py-6">
+      <div className="border-t border-border pt-6 pb-24">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-muted sm:flex-row">
           <p>© {new Date().getFullYear()} Studio Schedulle. Todos os direitos reservados.</p>
           <p>Studio Schedulle Serviços · CNPJ 61.617.284/0001-54</p>
