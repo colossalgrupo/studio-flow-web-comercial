@@ -5,6 +5,7 @@ import { buttonVariants } from "@/components/ui/button";
 
 const navLinks = [
   { href: "/#como-funciona", label: "Como funciona" },
+  { href: "/#apps", label: "Apps" },
   { href: "/#planos", label: "Planos" },
   { href: "/#faq", label: "Perguntas frequentes" },
 ];
