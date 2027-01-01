@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { buttonVariants } from "@/components/ui/button";
 
 const navLinks = [
+  { href: "/#vantagens", label: "Vantagens" },
   { href: "/#como-funciona", label: "Como funciona" },
   { href: "/#apps", label: "Apps" },
   { href: "/#planos", label: "Planos" },
@@ -19,7 +20,7 @@ export function SiteHeader() {
           Studio Schedulle
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-6 lg:flex xl:gap-8">
           {navLinks.map((link) => (
             <Link
               key={link.href}
