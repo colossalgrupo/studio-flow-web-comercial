@@ -16,7 +16,7 @@ const faqs = [
   {
     question: "Preciso da conta bancária de cada profissional?",
     answer:
-      "Sim, para o split automático cair certo é preciso que cada profissional cadastre os próprios dados bancários (ou chave Pix) no perfil dele dentro do Studio Schedulle. Isso evita que você precise repassar valores manualmente.",
+      "Sim. Ao cadastrar o profissional no painel, você informa os dados bancários e a chave Pix da conta dele, para o repasse cair no lugar certo. No app do profissional, ele acompanha o que tem a receber e o que já foi repassado.",
   },
   {
     question: "Dá pra mudar de plano depois?",
